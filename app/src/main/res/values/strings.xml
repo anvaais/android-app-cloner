@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">App Cloner</string>
+    <string name="work_profile_name">App Cloner Work</string>
+    <string name="device_admin_label">App Cloner Work Profile Controller</string>
+    <string name="device_admin_description">Manages isolated Work Profile creation, app installation, and app freezing/unfreezing.</string>
+</resources>
